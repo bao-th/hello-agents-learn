@@ -1,0 +1,15 @@
+{
+  "session_info": {
+    "session_id": "session_20261129_173951",
+    "user_id": "web_user",
+    "start_time": "2026-11-29T17:40:08.069367",
+    "duration_seconds": 84.260423
+  },
+  "learning_metrics": {
+    "documents_loaded": 0,
+    "questions_asked": 0,
+    "concepts_learned": 1
+  },
+  "memory_summary": "📊 记忆系统摘要\n总记忆数: 1\n当前会话: session_20261129_174055\n对话轮次: 0\n\n📋 记忆类型分布:\n  • 工作记忆: 0 条 (平均重要性: 0.00)\n  • 情景记忆: 0 条 (平均重要性: 0.00)\n  • 语义记忆: 1 条 (平均重要性: 0.80)\n\n⭐ 重要记忆 (前3条):\n  1. 加载了文档《634食品分析与营养评价（适用于食品与营养专业）-2025年（0821修订版）.pdf》 (重要性: 0.90)\n  2. 加载了文档《871食品微生物.pdf》 (重要性: 0.90)\n  3. 这是一个笔记的测试 (重要性: 0.80)",
+  "rag_status": "📊 **RAG 知识库统计**\n📝 命名空间: default\n📋 集合名称: rag_knowledge_base\n📂 存储根路径: ./knowledge_base\n📦 存储类型: qdrant\n📊 文档分块数: 38\n🔢 向量维度: 1024\n📎 距离度量: Cosine\n\n🟢 **系统状态**\n✅ RAG 管道: 正常\n✅ LLM 连接: 正常"
+}
