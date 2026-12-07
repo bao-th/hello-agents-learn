@@ -199,7 +199,7 @@ class MCPClient:
     async def __aenter__(self):
         """异步上下文管理器入口"""
         print("🔗 连接到 MCP 服务器...")
-        self.client = Client(self.server_source)
+        self.client = Client(self.server_source, mode="legacy")
         self._context_manager = self.client
         await self._context_manager.__aenter__()
         print("✅ 连接成功！")
