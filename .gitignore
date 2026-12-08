@@ -1,5 +1,2 @@
 /.env
 /.idea
-/chapter13/helloagents-trip-planner/frontend/node_modules/
-/chapter13/helloagents-trip-planner/backend/.env
-/chapter13/helloagents-trip-planner/frontend/package-lock.json
